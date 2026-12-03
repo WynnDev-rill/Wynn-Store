@@ -1,6 +1,6 @@
 {
-  "generatedAt": "2026-12-02T02:54:09Z",
-  "sha256": "498c44a355d207c89f6f54ac4fa88aefccd365a5c9fa5b0a022eb70e8cef2c0e",
+  "generatedAt": "2026-12-03T07:41:48Z",
+  "sha256": "60f7f4204857d29116309acf2d7f0cf2b38f40a12e4d1b4ad802baf319300b8a",
   "heroes": 133,
   "items": 187,
   "metaScopes": 6,
@@ -39,7 +39,7 @@
     {
       "name": "hub-items",
       "status": "ok",
-      "bytes": 623088
+      "bytes": 623265
     },
     {
       "name": "meta-all-0",
@@ -49,72 +49,77 @@
     {
       "name": "meta-all-1",
       "status": "ok",
-      "bytes": 778173
+      "bytes": 778325
     },
     {
       "name": "meta-epic-0",
       "status": "ok",
-      "bytes": 763947
+      "bytes": 762770
     },
     {
       "name": "meta-epic-1",
       "status": "ok",
-      "bytes": 756712
+      "bytes": 755898
     },
     {
       "name": "meta-legend-0",
       "status": "ok",
-      "bytes": 771393
+      "bytes": 771358
     },
     {
       "name": "meta-legend-1",
       "status": "ok",
-      "bytes": 764517
+      "bytes": 764320
     },
     {
       "name": "meta-mythic-0",
       "status": "ok",
-      "bytes": 772517
+      "bytes": 772286
     },
     {
       "name": "meta-mythic-1",
       "status": "ok",
-      "bytes": 766574
+      "bytes": 766160
     },
     {
       "name": "meta-honor-0",
       "status": "ok",
-      "bytes": 773877
+      "bytes": 773929
     },
     {
       "name": "meta-honor-1",
       "status": "ok",
-      "bytes": 769206
+      "bytes": 769407
     },
     {
       "name": "meta-glory-0",
       "status": "ok",
-      "bytes": 779501
+      "bytes": 779276
     },
     {
       "name": "meta-glory-1",
       "status": "ok",
-      "bytes": 776661
+      "bytes": 776446
     },
     {
       "name": "hub-season",
       "status": "ok",
-      "bytes": 359097
+      "bytes": 360881
     },
     {
-      "name": "build-9-roam",
+      "name": "build-109-jungle",
       "status": "ok",
-      "bytes": 3979
+      "bytes": 6074
     },
     {
       "name": "build-64-exp",
       "status": "ok",
-      "bytes": 3722
+      "bytes": 3723
+    },
+    {
+      "name": "build-9-roam",
+      "status": "ok",
+      "bytes": 3977
     },
     {
       "name": "build-4-exp",
@@ -122,24 +127,19 @@
       "bytes": 4294
     },
     {
-      "name": "build-109-jungle",
-      "status": "ok",
-      "bytes": 6076
-    },
-    {
-      "name": "build-28-jungle",
-      "status": "ok",
-      "bytes": 6160
-    },
-    {
       "name": "build-7-jungle",
       "status": "ok",
-      "bytes": 6111
+      "bytes": 6112
     },
     {
       "name": "build-55-roam",
       "status": "ok",
-      "bytes": 3914
+      "bytes": 3913
+    },
+    {
+      "name": "build-28-jungle",
+      "status": "ok",
+      "bytes": 6159
     },
     {
       "name": "build-45-exp",
@@ -149,17 +149,22 @@
     {
       "name": "build-120-exp",
       "status": "ok",
-      "bytes": 4358
+      "bytes": 4359
     },
     {
       "name": "build-93-roam",
       "status": "ok",
-      "bytes": 3782
+      "bytes": 3783
+    },
+    {
+      "name": "build-108-jungle",
+      "status": "ok",
+      "bytes": 6129
     },
     {
       "name": "build-36-mid",
       "status": "ok",
-      "bytes": 3692
+      "bytes": 3693
     },
     {
       "name": "build-77-roam",
@@ -169,7 +174,7 @@
     {
       "name": "build-2-jungle",
       "status": "ok",
-      "bytes": 6153
+      "bytes": 6161
     },
     {
       "name": "build-11-jungle",
@@ -179,12 +184,7 @@
     {
       "name": "build-99-exp",
       "status": "ok",
-      "bytes": 3748
-    },
-    {
-      "name": "build-108-jungle",
-      "status": "ok",
-      "bytes": 6127
+      "bytes": 3747
     },
     {
       "name": "build-87-jungle",
@@ -194,17 +194,17 @@
     {
       "name": "build-105-gold",
       "status": "ok",
-      "bytes": 3718
+      "bytes": 3719
     },
     {
       "name": "build-70-roam",
       "status": "ok",
-      "bytes": 4231
+      "bytes": 4227
     },
     {
       "name": "build-97-exp",
       "status": "ok",
-      "bytes": 4421
+      "bytes": 4419
     },
     {
       "name": "build-100-gold",
@@ -214,22 +214,22 @@
     {
       "name": "build-12-gold",
       "status": "ok",
-      "bytes": 3529
+      "bytes": 3557
     },
     {
       "name": "build-92-roam",
       "status": "ok",
-      "bytes": 4380
+      "bytes": 4377
     },
     {
       "name": "build-91-mid",
       "status": "ok",
-      "bytes": 3733
+      "bytes": 3734
     },
     {
       "name": "build-61-mid",
       "status": "ok",
-      "bytes": 4148
+      "bytes": 4147
     },
     {
       "name": "build-124-roam",
@@ -244,12 +244,12 @@
     {
       "name": "build-123-exp",
       "status": "ok",
-      "bytes": 4051
+      "bytes": 4052
     },
     {
       "name": "build-65-gold",
       "status": "ok",
-      "bytes": 3983
+      "bytes": 3984
     },
     {
       "name": "build-13-gold",
@@ -259,32 +259,32 @@
     {
       "name": "build-33-mid",
       "status": "ok",
-      "bytes": 3699
+      "bytes": 3698
     },
     {
       "name": "build-48-roam",
       "status": "ok",
-      "bytes": 4299
+      "bytes": 4298
     },
     {
       "name": "build-85-exp",
       "status": "ok",
-      "bytes": 4255
+      "bytes": 4256
     },
     {
       "name": "build-111-exp",
       "status": "ok",
-      "bytes": 5438
+      "bytes": 5440
     },
     {
       "name": "build-81-exp",
       "status": "ok",
-      "bytes": 3806
+      "bytes": 3805
     },
     {
       "name": "build-34-roam",
       "status": "ok",
-      "bytes": 4137
+      "bytes": 4138
     },
     {
       "name": "build-15-mid",
@@ -294,12 +294,7 @@
     {
       "name": "build-17-jungle",
       "status": "ok",
-      "bytes": 6104
-    },
-    {
-      "name": "build-76-mid",
-      "status": "ok",
-      "bytes": 3750
+      "bytes": 6105
     },
     {
       "name": "build-112-roam",
@@ -314,32 +309,37 @@
     {
       "name": "build-117-jungle",
       "status": "ok",
-      "bytes": 6103
+      "bytes": 6101
+    },
+    {
+      "name": "build-76-mid",
+      "status": "ok",
+      "bytes": 3752
     },
     {
       "name": "build-22-exp",
       "status": "ok",
-      "bytes": 4180
+      "bytes": 4182
     },
     {
       "name": "build-41-roam",
       "status": "ok",
-      "bytes": 4300
+      "bytes": 4366
     },
     {
       "name": "build-104-roam",
       "status": "ok",
-      "bytes": 4638
+      "bytes": 4640
     },
     {
       "name": "build-23-mid",
       "status": "ok",
-      "bytes": 3704
+      "bytes": 3703
     },
     {
       "name": "build-79-gold",
       "status": "ok",
-      "bytes": 3722
+      "bytes": 3720
     },
     {
       "name": "build-44-roam",
@@ -354,7 +354,7 @@
     {
       "name": "build-56-jungle",
       "status": "ok",
-      "bytes": 6103
+      "bytes": 6105
     },
     {
       "name": "build-60-gold",
@@ -379,12 +379,17 @@
     {
       "name": "build-21-jungle",
       "status": "ok",
-      "bytes": 6102
+      "bytes": 6101
     },
     {
       "name": "build-51-jungle",
       "status": "ok",
       "bytes": 6108
+    },
+    {
+      "name": "build-35-roam",
+      "status": "ok",
+      "bytes": 4340
     },
     {
       "name": "build-133-jungle",
@@ -394,7 +399,7 @@
     {
       "name": "build-49-roam",
       "status": "ok",
-      "bytes": 4296
+      "bytes": 4295
     },
     {
       "name": "build-43-gold",
@@ -409,62 +414,57 @@
     {
       "name": "build-54-exp",
       "status": "ok",
-      "bytes": 3926
-    },
-    {
-      "name": "build-35-roam",
-      "status": "ok",
-      "bytes": 4342
+      "bytes": 3925
     },
     {
       "name": "build-32-roam",
       "status": "ok",
-      "bytes": 3828
+      "bytes": 3830
     },
     {
       "name": "build-118-jungle",
       "status": "ok",
-      "bytes": 6086
+      "bytes": 6085
     },
     {
       "name": "build-116-jungle",
       "status": "ok",
-      "bytes": 6077
+      "bytes": 6079
     },
     {
       "name": "build-75-mid",
       "status": "ok",
-      "bytes": 4301
+      "bytes": 4302
     },
     {
       "name": "build-25-mid",
       "status": "ok",
-      "bytes": 5094
+      "bytes": 5095
     },
     {
       "name": "build-62-roam",
       "status": "ok",
-      "bytes": 3715
+      "bytes": 3717
     },
     {
       "name": "build-128-roam",
       "status": "ok",
-      "bytes": 3776
+      "bytes": 3778
     },
     {
       "name": "build-8-jungle",
       "status": "ok",
-      "bytes": 6079
+      "bytes": 6087
     },
     {
       "name": "build-40-gold",
       "status": "ok",
-      "bytes": 3825
+      "bytes": 3826
     },
     {
       "name": "build-98-roam",
       "status": "ok",
-      "bytes": 3973
+      "bytes": 3974
     },
     {
       "name": "build-78-roam",
@@ -484,12 +484,12 @@
     {
       "name": "build-37-exp",
       "status": "ok",
-      "bytes": 3803
+      "bytes": 3804
     },
     {
       "name": "build-18-gold",
       "status": "ok",
-      "bytes": 3718
+      "bytes": 3720
     },
     {
       "name": "build-67-jungle",
@@ -509,22 +509,22 @@
     {
       "name": "build-20-roam",
       "status": "ok",
-      "bytes": 4096
+      "bytes": 4116
     },
     {
       "name": "build-127-exp",
       "status": "ok",
-      "bytes": 4002
+      "bytes": 4004
     },
     {
       "name": "build-68-mid",
       "status": "ok",
-      "bytes": 3719
+      "bytes": 3720
     },
     {
       "name": "build-96-mid",
       "status": "ok",
-      "bytes": 3689
+      "bytes": 3691
     },
     {
       "name": "build-86-mid",
@@ -539,17 +539,17 @@
     {
       "name": "build-58-jungle",
       "status": "ok",
-      "bytes": 6188
+      "bytes": 6189
     },
     {
       "name": "build-88-exp",
       "status": "ok",
-      "bytes": 3980
+      "bytes": 4184
     },
     {
       "name": "build-102-roam",
       "status": "ok",
-      "bytes": 4111
+      "bytes": 4306
     },
     {
       "name": "build-114-gold",
@@ -557,14 +557,9 @@
       "bytes": 5388
     },
     {
-      "name": "build-19-roam",
-      "status": "ok",
-      "bytes": 4108
-    },
-    {
       "name": "build-74-exp",
       "status": "ok",
-      "bytes": 3748
+      "bytes": 3749
     },
     {
       "name": "build-1-gold",
@@ -572,9 +567,14 @@
       "bytes": 5376
     },
     {
+      "name": "build-19-roam",
+      "status": "ok",
+      "bytes": 4107
+    },
+    {
       "name": "build-31-gold",
       "status": "ok",
-      "bytes": 3559
+      "bytes": 3558
     },
     {
       "name": "build-5-mid",
@@ -589,17 +589,17 @@
     {
       "name": "build-107-gold",
       "status": "ok",
-      "bytes": 3980
+      "bytes": 3979
     },
     {
       "name": "build-122-jungle",
       "status": "ok",
-      "bytes": 6106
+      "bytes": 6104
     },
     {
       "name": "build-119-mid",
       "status": "ok",
-      "bytes": 4633
+      "bytes": 5092
     },
     {
       "name": "build-130-gold",
@@ -609,7 +609,7 @@
     {
       "name": "build-46-mid",
       "status": "ok",
-      "bytes": 3713
+      "bytes": 3714
     },
     {
       "name": "build-103-exp",
@@ -619,7 +619,7 @@
     {
       "name": "build-52-mid",
       "status": "ok",
-      "bytes": 4161
+      "bytes": 4159
     },
     {
       "name": "build-106-exp",
@@ -629,37 +629,37 @@
     {
       "name": "build-94-jungle",
       "status": "ok",
-      "bytes": 6114
+      "bytes": 6113
     },
     {
       "name": "build-14-roam",
       "status": "ok",
-      "bytes": 4109
+      "bytes": 4108
     },
     {
       "name": "build-39-jungle",
       "status": "ok",
-      "bytes": 6104
+      "bytes": 6103
     },
     {
       "name": "build-29-exp",
       "status": "ok",
-      "bytes": 3798
+      "bytes": 3796
     },
     {
       "name": "build-3-jungle",
       "status": "ok",
-      "bytes": 6131
+      "bytes": 6130
     },
     {
       "name": "build-63-mid",
       "status": "ok",
-      "bytes": 3690
+      "bytes": 3691
     },
     {
       "name": "build-90-exp",
       "status": "ok",
-      "bytes": 4305
+      "bytes": 4306
     },
     {
       "name": "build-131-exp",
@@ -689,12 +689,12 @@
     {
       "name": "build-6-roam",
       "status": "ok",
-      "bytes": 3782
+      "bytes": 3781
     },
     {
       "name": "build-59-exp",
       "status": "ok",
-      "bytes": 4308
+      "bytes": 4307
     },
     {
       "name": "build-66-mid",
@@ -704,32 +704,32 @@
     {
       "name": "build-110-mid",
       "status": "ok",
-      "bytes": 3726
+      "bytes": 3724
     },
     {
       "name": "build-57-mid",
       "status": "ok",
-      "bytes": 4181
-    },
-    {
-      "name": "build-89-gold",
-      "status": "ok",
-      "bytes": 5395
+      "bytes": 4180
     },
     {
       "name": "build-38-mid",
       "status": "ok",
-      "bytes": 3698
+      "bytes": 4154
     },
     {
-      "name": "build-115-mid",
+      "name": "build-89-gold",
       "status": "ok",
-      "bytes": 3703
+      "bytes": 5393
     },
     {
       "name": "build-83-exp",
       "status": "ok",
       "bytes": 3779
+    },
+    {
+      "name": "build-115-mid",
+      "status": "ok",
+      "bytes": 3705
     },
     {
       "name": "build-30-jungle",
@@ -739,7 +739,7 @@
     {
       "name": "build-113-jungle",
       "status": "ok",
-      "bytes": 6104
+      "bytes": 6103
     },
     {
       "name": "build-95-exp",
@@ -747,29 +747,29 @@
       "bytes": 4404
     },
     {
-      "name": "build-101-mid",
-      "status": "ok",
-      "bytes": 3721
-    },
-    {
       "name": "build-129-mid",
       "status": "ok",
-      "bytes": 3692
+      "bytes": 3693
     },
     {
       "name": "build-50-mid",
       "status": "ok",
-      "bytes": 4609
+      "bytes": 4607
     },
     {
       "name": "build-125-mid",
       "status": "ok",
-      "bytes": 3673
+      "bytes": 3672
     },
     {
       "name": "build-16-exp",
       "status": "ok",
       "bytes": 5434
+    },
+    {
+      "name": "build-101-mid",
+      "status": "ok",
+      "bytes": 3720
     }
   ]
 }
